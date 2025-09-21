@@ -1,0 +1,400 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_UbWAfT": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_XxFKG3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Your ideal belt is here!",
+            "heading_size": "h0"
+          }
+        },
+        "liquid_KFx6bR": {
+          "type": "liquid",
+          "settings": {
+            "c-liq": "<img style=\"width:378px; height:auto\" src=\"https://cdn.shopify.com/s/files/1/0979/4312/6341/files/trustpilot-white_1.svg?v=1757222382\"/>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_XxFKG3",
+        "liquid_KFx6bR"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {{display: none; }}",
+        "h2 {color: rgb(var(--color-base-text)); background: #fff; transform: rotate(-2deg); padding: 10px; line-height: 1;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-desktop-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-ffabf7c9-f926-4264-8950-0fe13932f761",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_banner_UG8ebF": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_hHQJMr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Votre ceinture idéale est ici !",
+            "heading_size": "h0"
+          }
+        },
+        "liquid_dJQzV8": {
+          "type": "liquid",
+          "settings": {
+            "c-liq": "<img style=\"width:240px; height:auto\" src=\"https://cdn.shopify.com/s/files/1/0979/4312/6341/files/trustpilot-white_1.svg?v=1757222382\"/>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hHQJMr",
+        "liquid_dJQzV8"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 768px) {{display: none; }}",
+        "h2 {color: rgb(var(--color-base-text)); background: #fff; transform: rotate(-2deg); padding: 10px; line-height: 1; font-size: 26px !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-mobile-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-ffabf7c9-f926-4264-8950-0fe13932f761",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "custom_liquid_CN3tbz": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"section-template--23000285970760__624b3729-0cae-4467-9c32-faac8f5c819f-padding\">\n    <style>\n  .responsive-img {\n    width: 100%;\n    height: auto;\n  }\n</style>\n<div class=\"page-width\"> \n<img class=\"responsive-img only-desktop\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/offre-privilege-desktop.jpg?v=1739458569\" alt=\"Offre Privilège\">\n<img class=\"responsive-img only-mobile\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/offre-privilege-mobile.jpg?v=1739458438\" alt=\"Offre Privilège\">\n</div>\n  </div>\n\n\n\n<style>\n@media screen and (max-width: 749px) {\n    .only-desktop {\n        display: none !important;\n    }\n}\n\n@media screen and (min-width: 749px) {\n    .only-mobile{\n        display: none !important;\n    }\n}\n</style>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 24
+      }
+    },
+    "featured_collection_wGni4B": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product-grid .card__information .card__heading {display: -webkit-box; max-width: 100%; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1; font-size: 17px; font-family: outfit;}",
+        ".price {font-weight: bold; font-size: 20px;}",
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "tendances-femme",
+        "products_to_show": 8,
+        "title": "Tendances Femme",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_hHgRzf": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product-grid .card__information .card__heading {display: -webkit-box; max-width: 100%; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1; font-size: 17px; font-family: outfit;}",
+        ".price {font-weight: bold; font-size: 20px;}",
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "meilleures-ventes-homme",
+        "products_to_show": 8,
+        "title": "Tendances Homme",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_QFkc6D": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_7WyAwp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Qui sommes-nous ?",
+            "heading_size": "h1"
+          }
+        },
+        "text_LeKyRP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Fondés en Haute-Vienne, à Limoges, nous vous proposons un <strong>large choix de ceintures</strong> pour femme et pour homme au <strong>meilleur prix</strong>, alliant <strong>durabilité</strong> et <strong>style</strong>, pour s'assurer que votre ceinture soit plus qu’un simple accessoire mais un véritable reflet de votre personnalité. Notre <strong>dévouement à la satisfaction client </strong>est gravé dans notre éthique. Nous sommes honorés de porter le sceau \"Excellent\" sur Trustpilot, un reflet fidèle de notre engagement indéfectible envers la qualité de nos produits et de notre service client. Et si vous avez des questions ou besoin d’aide ? <strong>Magali est à votre disposition par téléphone</strong>, prête à vous assister dans votre quête de la ceinture parfaite.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_wEMYwC": {
+          "type": "button",
+          "settings": {
+            "button_label": "EN SAVOIR PLUS",
+            "button_link": "shopify://pages/about-us",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_7WyAwp",
+        "text_LeKyRP",
+        "button_wEMYwC"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/couple_client.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_dpwFxX": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_yBW46F": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ceintures Femme",
+            "heading_size": "h1"
+          }
+        },
+        "text_ecAaXw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Découvrez le <strong>raffinement ultime</strong> avec notre nouvelle gamme de ceintures pour femmes. Un accessoire essentiel qui combine<strong> style et qualité</strong>. Choisissez parmi une diversité de styles, de tailles et de couleurs, chaque pièce conçue pour sublimer votre look et <strong>exprimer votre individualité</strong>. Nos ceintures, uniques et élégantes, sont fabriquées avec des matériaux de première qualité pour assurer durabilité et confort. Elles sont le symbole de la sophistication, ajoutant une touche de luxe à votre garde-robe. N'attendez plus  et exprimez votre style dès aujourd'hui. Nos ceintures pour femmes sont <strong>l'accessoire ultime pour celles qui cherchent à se démarquer</strong>.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_DXNGm6": {
+          "type": "button",
+          "settings": {
+            "button_label": "VOIR LA COLLECTION",
+            "button_link": "shopify://collections/ceinture-femme",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_yBW46F",
+        "text_ecAaXw",
+        "button_DXNGm6"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/unnamed_3.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_VH9WhC": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_dxihtH": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ceintures Homme",
+            "heading_size": "h1"
+          }
+        },
+        "text_XkPNrE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Plongez dans notre univers de distinction avec notre collection inédite de ceintures pour hommes. Chaque ceinture révèle votre élégance. Conçues à partir de matériaux de qualité, nos ceintures garantissent non seulement une <strong>résistance</strong> à toute épreuve, mais également un <strong>confort</strong> sans compromis. Elles incarnent l'essence même du<strong> luxe discret</strong>, offrant à chaque tenue une élégance sans effort et un niveau de raffinement exemplaire. Embarquez dans une aventure stylistique avec notre collection et affirmez votre style  aujourd'hui. Nos ceintures pour hommes sont plus qu'un accessoire, elles sont <strong>le sceau de l'homme moderne</strong>, affirmé et élégant.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_Y998XG": {
+          "type": "button",
+          "settings": {
+            "button_label": "VOIR LA COLLECTION",
+            "button_link": "shopify://collections/mens-bestseller",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_dxihtH",
+        "text_XkPNrE",
+        "button_Y998XG"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/unnamed_4.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_dK94VJ": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_rPHCDL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quels sont les différents types de ceintures ?",
+            "icon": "none",
+            "row_content": "<h4><strong>Une variété de styles pour chaque occasion</strong></h4><p>Une ceinture n'est pas seulement un moyen pratique de maintenir votre pantalon en place, c'est aussi un accessoire de mode qui peut compléter votre tenue et exprimer votre style personnel. Il existe plusieurs types de ceintures, chacun ayant sa propre personnalité et convenant à différents styles et occasions.</p><h4><strong>Les ceintures à boucle</strong></h4><p>Le type de ceinture le plus courant est la ceinture à boucle. Celles-ci ont une boucle métallique à une extrémité et un certain nombre de trous à l'autre extrémité, permettant un ajustement personnalisé. Les boucles peuvent être simples et discrètes, ou grandes et ornées, selon le style de la ceinture.</p><ul><li><a href=\"/collections/ceinture-cuir-pour-femme\" title=\"Ceinture en Cuir pour Femme\">Ceintures en cuir pour femme</a></li><li><a href=\"/collections/ceinture-casual\" title=\"Ceinture en Cuir Homme\">Ceintures en cuir pour homme</a></li></ul><p></p><h4><strong>Les ceintures tressées</strong></h4><p>Les ceintures tressées sont conçues avec une série de brins entrelacés, ce qui leur donne une allure décontractée et bohème. Elles sont souvent réalisées en cuir ou en matériaux synthétiques et sont idéales pour les tenues de week-end ou les looks estivaux.</p><ul><li><a href=\"/collections/ceintures-tressees-pour-femmes\" title=\"Ceinture Tressée pour Femme\">Ceintures tressées pour femme</a></li><li><a href=\"/collections/ceinture-tressee\" title=\"Ceinture Tressée pour Homme\">Ceintures tressées pour homme</a></li></ul><p></p><h4><strong>Les ceintures larges</strong></h4><p>Les ceintures larges sont souvent portées pour faire une déclaration de mode plutôt que pour leur fonctionnalité. Elles peuvent être portées à la taille ou sur les hanches et sont souvent utilisées pour ajouter une touche d'élégance à une robe ou pour donner de la structure à une tenue ample.</p><ul><li><a href=\"/collections/ceintures-larges-pour-femme\" title=\"Ceinture Large Taille Haute pour Femme\">Ceintures larges pour femme</a></li></ul><p></p><h4><strong>Les ceintures fines</strong></h4><p>Les ceintures fines, également appelées ceintures de taille, sont principalement utilisées pour définir la taille, en particulier lorsqu'elles sont portées avec des robes ou des tuniques. Elles peuvent être simples et discrètes ou ornées de bijoux ou de strass.</p><ul><li><a href=\"/collections/ceintures-fines-pour-femme\" title=\"Ceinture Fine pour Femme\">Ceintures fines pour femme</a></li></ul><p></p><h4><strong>Les ceintures élastiques</strong></h4><p>Les ceintures élastiques offrent un ajustement confortable et flexible. Elles sont souvent utilisées pour des tenues décontractées ou sportives, mais peuvent également être trouvées dans des styles plus habillés avec des détails métalliques ou des boucles ornées.</p><ul><li><a href=\"/collections/ceinture-elastique-pour-femme\" title=\"Ceinture élastique pour Femme\">Ceintures élastiques pour femme</a></li><li><a href=\"/collections/ceinture-elastique-pour-homme\" title=\"Ceinture Élastique pour Homme\">Ceintures élastiques pour homme</a></li></ul><p></p><h4><strong>Les ceintures à chaîne</strong></h4><p>Les ceintures à chaîne sont fabriquées à partir de liens métalliques et sont souvent portées pour leur style plutôt que pour leur fonctionnalité. Elles peuvent être portées à la taille ou aux hanches et peuvent ajouter une touche de glamour ou d'audace à une tenue.</p><ul><li><a href=\"https://laboutiquedelaceinture.fr/collections/ceinture-chaine\" title=\"https://laboutiquedelaceinture.fr/collections/ceinture-chaine\">Ceintures chaînes</a></li></ul><p></p><p>En fin de compte, le type de ceinture que vous choisissez dépend de votre style personnel, de l'occasion et de la tenue que vous portez. Que vous recherchiez une ceinture fonctionnelle pour votre jean préféré ou un accessoire de mode pour compléter votre robe de soirée, il existe une ceinture qui convient parfaitement.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_QwgTHG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment bien choisir ma ceinture ?",
+            "icon": "none",
+            "row_content": "<h4><strong>Le choix de l'accessoire parfait</strong></h4><p>Choisir la bonne ceinture peut paraître simple en théorie, mais avec la variété de styles, de matériaux et de tailles disponibles, cela peut rapidement devenir compliqué. Voici quelques conseils pour vous aider à choisir la ceinture parfaite.</p><h4><strong>Considérez le style de votre tenue</strong></h4><p>Tout d'abord, pensez au type de tenue que vous porterez avec la ceinture. Pour une tenue décontractée, une ceinture tressée ou une ceinture à boucle en métal simple pourrait être appropriée. Pour une tenue plus formelle, une ceinture en cuir lisse avec une boucle polie serait un bon choix. Pour une soirée, une ceinture ornée de strass ou une ceinture à chaîne pourrait ajouter la touche finale parfaite à votre look.</p><h4><strong>Choisissez la bonne taille</strong></h4><p>Il est essentiel de choisir une ceinture de la bonne taille. En général, votre ceinture doit être un peu plus longue que votre tour de taille, avec suffisamment d'excès pour passer à travers la première boucle de votre ceinture, mais pas tellement qu'elle pend de manière désordonnée. Les ceintures sont généralement disponibles en tailles allant du petit au grand, et vous devriez choisir une taille qui correspond à votre tour de taille. Pour ne pas vous tromper, pensez à consulter notre <a href=\"/pages/choisissez-votre-taille\" title=\"Quelle taille de ceinture choisir ?\">guide des tailles</a>. </p><h4><strong>Choisissez la largeur de votre ceinture</strong></h4><p>La largeur de la ceinture est un autre facteur important à considérer. Les ceintures fines sont généralement plus formelles et peuvent être portées avec des costumes ou des robes, tandis que les ceintures plus larges ont tendance à être plus décontractées et peuvent être portées avec des jeans ou des pantalons décontractés.</p><h4><strong>Choisissez le bon matériau</strong></h4><p>Le matériau de la ceinture peut également faire une grande différence dans son apparence et sa durabilité. Les ceintures en cuir sont un choix classique qui peut être porté avec une variété de tenues. Les ceintures en toile ou en tissu peuvent être plus décontractées et colorées, tandis que les ceintures en métal peuvent ajouter un éclat glamour à une tenue de soirée.</p><h4><strong>Faites attention aux détails</strong></h4><p>Enfin, n'oubliez pas de prêter attention aux détails. La boucle de la ceinture, les coutures et les éventuelles décorations peuvent tous ajouter du caractère à la ceinture et à votre tenue dans son ensemble.</p><p>En somme, le choix de la bonne ceinture dépend de votre style personnel, du type de tenue que vous portez, et des détails que vous recherchez. Avec ces conseils, vous serez bien équipé pour trouver la ceinture parfaite pour vous.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_UK6ami": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quelle taille de ceinture choisir ?",
+            "icon": "none",
+            "row_content": "<p>Pour déterminer la taille adéquate de votre ceinture, qu'il s'agisse d'un modèle pour femme ou pour homme, vous pouvez vous baser sur la taille française ou américaine de votre pantalon, ou bien sur votre tour de taille. Vous pouvez ensuite <a href=\"/pages/choisissez-votre-taille\" title=\"Quelle taille de ceinture choisir ?\">consulter notre guide des tailles</a> pour affiner votre choix.</p><p>Si vous n'êtes pas certain de la taille à choisir pour votre ceinture, nous vous recommandons d'opter pour une taille légèrement supérieure à votre taille habituelle. En effet, il sera toujours plus aisé de réduire la longueur de la ceinture que de l'augmenter.</p><p>Pour ajuster la taille de votre ceinture, vous pouvez faire appel à un cordonnier, qui pourra généralement effectuer cette opération sans frais supplémentaires. Alternativement, vous pouvez aussi ajuster la taille de votre ceinture vous-même en suivant quelques étapes simples et faciles à réaliser.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_LKiUck": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pourquoi choisir La Boutique de la Ceinture ?",
+            "icon": "none",
+            "row_content": "<p>Découvrez les <strong>10 bonnes raisons</strong> de Choisir vos Ceintures sur La Boutique de la Ceinture<br/><br/><strong>1. Entreprise Française : </strong>Nous sommes fiers d'être une entreprise Française implantée à Limoges, en Haute-Vienne.<br/><br/><strong>2. Sélection incomparable :</strong> Notre vaste gamme de ceintures satisfait toutes les envies et s'adapte à tous les budgets.<br/><br/><strong>3. Assistance personnalisée : </strong>Notre dévoué service client est à votre écoute. Contactez-nous même par téléphone au 05 86 88 00 65 pour une réponse rapide.<br/><br/><strong>4. Excellence confirmée : </strong>Nous avons le privilège d’être évalués comme Excellent sur Trustpilot, avec plus de 500 témoignages enthousiastes.<br/><br/><strong>5. Transactions sécurisées :</strong>  Effectuez vos achats en toute tranquillité grâce à nos paiements 100% sécurisés. Chèques et virements bancaires acceptés !<br/><br/><strong>6. Garantie Satisfaction : </strong>Vous n'êtes pas entièrement satisfait(e) ? Aucun souci - vous pouvez retourner votre commande gratuitement sous 30 jours.<br/><br/><strong>7. Livraison Offerte : </strong>Nous tenons à ce que votre expérience soit parfaite. Profitez de la livraison gratuite, quel que soit le montant de votre commande.<br/><br/><strong>8. Prête à offrir : </strong>Chaque commande est emballée avec soin dans un sac en toile de jute, la rendant idéale pour un cadeau élégant.<br/><br/><strong>9. Paiement facilité :</strong> Nous offrons la possibilité de régler en 4x sans frais grâce à Paypal, rendant l’achat encore plus accessible.<br/><br/><strong>10. Promotions alléchantes : </strong>Soyez à l’affût ! Nous proposons régulièrement des promotions qui vous feront craquer.<br/><br/>N'attendez plus pour découvrir et commander votre prochaine ceinture coup de cœur dès maintenant ! ❤️🔥 </p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_rPHCDL",
+        "collapsible_row_QwgTHG",
+        "collapsible_row_UK6ami",
+        "collapsible_row_LKiUck"
+      ],
+      "custom_css": [
+        ".accordion__title {font-family: \"Outfit\"; font-size: 20px;}"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "LA BOUTIQUE DE LA CEINTURE",
+        "heading": "Questions fréquentes",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 40
+      }
+    }
+  },
+  "order": [
+    "image_banner_UbWAfT",
+    "image_banner_UG8ebF",
+    "custom_liquid_CN3tbz",
+    "featured_collection_wGni4B",
+    "featured_collection_hHgRzf",
+    "image_with_text_QFkc6D",
+    "image_with_text_dpwFxX",
+    "image_with_text_VH9WhC",
+    "collapsible_content_dK94VJ"
+  ]
+}

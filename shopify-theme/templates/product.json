@@ -1,0 +1,315 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "custom_liquid_MQfRnb": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"lbdlc-benefits-card\">  \n<ul>  \n  \n  \n\t\n  \n\t\n  \n\t\n  \n\t\n  \n\n<li class=\"top_vente\">\nTop Vente  \n</li>  \n\t\n  \n\t\n \n\n    \n\t\n  \n\t\n  \n\t\n  \n\t\n  \n\t\n  \n\t\n \n  \n\n\n\t\n  \n      \n         \n            \n            <li>Cuir Grainé</li>\n            \n         \n      \n  \n\n\n\n<li>\n\n    \nLargeur 3.5 cm\n\t \n\t   \n</li>\n\n\n\n</ul>\n</div>\n\n<style>\n#lbdlc-benefits-card ul {\n  display:flex;\n  width:100%;\n  margin-bottom:15px;\n  list-style-type: none;\n    margin-block-start: 0;\n    margin-block-end: 0;\n    margin-inline-start: 0px;\n    margin-inline-end: 0;\n    padding-inline-start: 0;\n}\n\n    \n#lbdlc-benefits-card li {\n   display:flex;\n    font-weight:600;\n  font-size:13px;\n  border-left:4px solid rgb(var(--color-base-text));\n  color:rgb(var(--color-base-text));\n    background:rgb(var(--color-base-background-2));\n  padding:0 4px;\n  margin-right:10px;\n  line-height:1.2;\n  margin-bottom:5px;\n}\n#lbdlc-benefits-card .top_vente {\n  color:#fff;\n  background:#c4ae87 !important;\n  border-left:0;\n}\n    \n  </style>"
+          }
+        },
+        "custom_liquid_nztcw6": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"Available_Product_Section\">\n\n\n    <span class=\"Available_Product\"><span class=\"icon icon--inventory\"></span>Livraison GRATUITE</span>\n\n  \n</div>\n\n<style>\n.Available_Product_Section {\n\n}\n.Available_Product  {\n  display: flex;\n    align-items: center;\n    width: fit-content;\n      font-size:16px !important;\n  font-family: \"Twentieth Century\", sans-serif !important;\n  letter-spacing:0.6px !important;\n    color:#2eae7a  !important;\n  font-weight:800  !important;\n} \n\n@keyframes pulse-animation {\n  0% {\n    box-shadow: 0 0 0 0px rgba(88, 172, 126, 0.5);\n  }\n  100% {\n    box-shadow: 0 0 0 10px rgba(88, 172, 126, 0);\n  }\n}\n\n.Available_Product::before {\n      content: \"\";\n    width: 10px;\n    height: 10px;\n    display: block;\n    border-radius: 20px;\n    margin-right: 5px;\n    background: #2eae7a;\n    box-shadow: 0px 0px 1px 1px #0000001a;\n    animation: pulse-animation 2s infinite;\n  \n}\n</style>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "custom_liquid_faCzKd": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<!-- Size Guide Section -->\n<div style=\"clear: both; padding: 0 0 15px 0; font-size: 15px; line-height: 1.2; text-align: center;\">\n  <span style=\"font-weight: bold; padding: 0 3px;\">\n    NOTRE GUIDE DES TAILLES EST UNIQUE\n  </span>\n  <br>\n  ⇢ <a href=\"#\" class=\"as-size-guide-easy-trigger\" style=\"font-weight: bold; color: rgb(var(--color-base-text));\">Consultez notre Guide</a> ⇠\n</div>\n\n<!-- Place THIS at the bottom of theme.liquid (just before </body>) -->\n<div id=\"sizeGuideModal\" class=\"modal\">\n  <div class=\"modal-content\">\n    <span class=\"close\">&times;</span>\n    <img src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/guide-taille-ceinture-2-wo.jpg?v=1735295141\" \n         alt=\"Guide des tailles\" class=\"popup-img\">\n  </div>\n</div>\n\n<style>\n/* Full Page Modal */\n#sizeGuideModal.modal {\n  display: none;\n  position: fixed !important;\n  z-index: 999999 !important; /* Above all Shopify elements */\n  inset: 0;\n  background: rgba(0,0,0,0.85);\n  justify-content: center;\n  align-items: center;\n}\n\n/* Modal Content */\n#sizeGuideModal .modal-content {\n  position: relative;\n  max-width: 95%;\n  max-height: 95%;\n  background: transparent;\n  padding: 0;\n  border-radius: 0;\n}\n\n/* Close Button */\n#sizeGuideModal .close {\n  position: absolute;\n  top: 15px; right: 25px;\n  font-size: 35px;\n  font-weight: bold;\n  color: #fff;\n  cursor: pointer;\n  transition: 0.2s;\n}\n\n#sizeGuideModal .close:hover {\n  color: red;\n}\n\n/* Responsive Image */\n#sizeGuideModal .popup-img {\n  display: block;\n  max-width: 100%;\n  max-height: 90vh;\n  margin: auto;\n  border-radius: 10px;\n  box-shadow: 0 0 15px rgba(0,0,0,0.5);\n}\n</style>\n\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function() {\n  const modal = document.getElementById(\"sizeGuideModal\");\n  const trigger = document.querySelector(\".as-size-guide-easy-trigger\");\n  const closeBtn = modal.querySelector(\".close\");\n\n  if (trigger) {\n    trigger.addEventListener(\"click\", function(e) {\n      e.preventDefault();\n      modal.style.display = \"flex\";\n    });\n  }\n\n  if (closeBtn) {\n    closeBtn.addEventListener(\"click\", function() {\n      modal.style.display = \"none\";\n    });\n  }\n\n  window.addEventListener(\"click\", function(e) {\n    if (e.target === modal) {\n      modal.style.display = \"none\";\n    }\n  });\n});\n</script>"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "custom_liquid_zGBkDq": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"product_reassurance\" style=\"text-align:center;margin-bottom:0;margin-top:0;\">\n  <a href=\"#trustpilot-reviews\">\n  <img alt=\"Trustpilot\" style=\"max-width:80%;\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/trustpilot.svg?v=1737368976\"> \n </a>\n   <span style=\"display:block; margin:0 auto;line-height:1.1;font-weight:800;\">\nLivraison &amp; Retours Gratuits\n</span>\n   \n  \n<span style=\"display:block;height:1px;width:140px;margin:0 auto;margin-bottom:10px;margin-top:10px;background: rgb(255,255,255);\nbackground: linear-gradient(90deg, rgba(255,255,255,1) 10%, rgba(151,163,182,1) 50%, rgba(255,255,255,1) 90%);\"></span>\n  \n  <span style=\"display:block;max-width:340px; margin:0 auto;line-height:1.3;margin-top:0;font-size:16px;\">\n  Service Client <strong><style>\n.lbdb-phone {\n  border: 1px solid rgb(var(--color-base-text));\n  border-radius: 15px;\n  padding: 0 5px;\n  padding-left: 30px;\n  font-size: 15px;\n  text-decoration: none;\n  background: rgb(81, 154, 253);\n  background: linear-gradient(\n    90deg,\n    rgba(81, 154, 253, 1) 0%,\n    rgba(81, 154, 253, 1) 7%,\n    rgba(255, 255, 255, 1) 7%,\n    rgba(255, 255, 255, 1) 12%,\n    rgba(230, 60, 41, 1) 12%,\n    rgba(230, 60, 41, 1) 18%,\n    rgba(255, 255, 255, 0) 18%,\n    rgba(255, 255, 255, 0) 100%\n  );\n}\n\n</style>\n\n  <a class=\"lbdb-phone\">\n    05 86 88 00 65\n  </a> </strong></span>\n <div style=\"font-size:13px;margin-top:-2px;\">Lun-Ven / 10H-12H, 14H-17H</div><br>\n</div>\n\n<style>\n.product_review {\n  display:block;\nbackground:rgb(var(--color-base-background-2)) ;\n  padding:10px 15px;\n  line-height:1.3;\n  font-size:18px;\n  font-weight:400 !important;\n  border-radius:10px;\n  margin:10px 0 15px 0  !important;\n}\n\n    /* Tooltip container */\n.reviewtip {\n  position: relative;\n  display: inline-block;\n  text-decoration:none;\n}\n\n/* Tooltip text */\n.reviewtip .reviewtiptext {\n  visibility: hidden;\n  width: 280px;\n  background-color:rgb(var(--color-base-text));\n  color: #fff;\n  text-align: center;\n  border-radius: 6px;\n  font-size:100%;\n  padding:10px; \n  /* Position the tooltip text - see examples below! */\n  position: absolute;\n  z-index:9999999999999999999;\n  text-decoration:none;\n}\n\n/* Show the tooltip text when you mouse over the tooltip container */\n.reviewtip:hover .reviewtiptext {\n  visibility: visible;\n}\n\n\n.reviewtip-bottom {\n    top: 125%;\n    left: 50%;\n    margin-left: -220px;\n}\n\n  .reviewtip-bottom::after {\n    content: \"\";\n    position: absolute;\n    bottom: 100%;\n    left:79%;\n    margin-left: -5px;\n    border-width: 5px;\n    border-style: solid;\n    border-color: transparent transparent rgb(var(--color-base-text)) transparent;\n}\n\n</style>\n\n<style>\n@media screen and (prefers-reduced-motion: no-preference) { \nhtml { scroll-behavior:smooth;}}\n#custom_product_description td   { padding:5px 0;border-top:0;border-left:0;border-right:0;border-bottom:1px solid #ddd;line-height:1.2;}\n#custom_product_description table, #custom_product_description tbody {border:0 !important;box-shadow:none;}\n \n  button.more-details {\n  display:block;\n  height:20px; \n   width:100%; \n  background: transparent;\n  outline: 0;\n  border: 0;\n  color: rgb(var(--color-base-text));\n  font-weight: 400;\n  font-size: 1rem;\n  padding: 0;\n  cursor: pointer;\n  text-decoration: underline;\n  text-align:right;\n  margin-top:5px;  \n}\n  button.more-details:hover {\n  color: rgb(var(--color-base-text));\n  text-decoration: underline;\n}\n    div.more-details-zone {\n  font-size:80%;\n  line-height:1.2;\n  margin-top:10px;    \n}\n  \n</style>"
+          }
+        },
+        "collapsible_tab_kRWp8e": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Description produit",
+            "icon": "none",
+            "content": "{{ product.description }}",
+            "page": ""
+          }
+        },
+        "collapsible_tab_XUT6fV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Quelle taille choisir ?",
+            "icon": "none",
+            "content": "",
+            "page": "quelle-taille-choisir"
+          }
+        },
+        "collapsible_tab_9EM6rE": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Livraison & Retours",
+            "icon": "none",
+            "content": "<p>La <strong>livraison est gratuite</strong> sans minimum d'achat. Nous livrons <strong>à domicile</strong> en France, en Belgique et en Suisse par Colissimo. <strong>Votre livraison est estimée chez vous dès le <br/>20 Septembre</strong>. La livraison \"No Stress\" est incluse : livraison directement en boite aux lettres ou en Point Relais si vous n'êtes pas chez vous au moment de la livraison. Chaque commande est <strong>soigneusement emballée dans un petit sac en toile de jute biodégradable et recyclable</strong>. Notez que notre délai de livraison peut être rallongé de quelques jours en période de forte activité.</p><p><strong>Retours Faciles & Gratuits</strong></p><p>Les retours sont gratuits pour toute demande d'échange ou demande de bon d'achat. En cas de demande de remboursement, des frais de retour de 6,90 € seront déduits du montant remboursé. Nous effectuons les remboursements dans un délai maximum de 10 jours après réception de votre retour, directement sur le moyen de paiement utilisé lors de la commande.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_ByPEA7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Qui sommes nous ?",
+            "icon": "none",
+            "content": "<p><strong>Chez nous, la Ceinture est Reine  et les Clients sont Rois 🙂 ! </strong> </p><p>Installée en Haute-Vienne, à Limoges, nous vous proposons un large choix de ceintures pour femme et pour homme au meilleur prix, alliant durabilité et style, pour s'assurer que votre ceinture soit plus qu’un simple accessoire mais un véritable reflet de votre personnalité. </p><p>Notre <strong>dévouement à la satisfaction client </strong>est gravé dans notre éthique. Nous sommes honorés de porter le sceau \"Excellent\" sur Trustpilot, un reflet fidèle de notre engagement indéfectible envers la qualité de nos produits et de notre service client. </p><p>Et si vous avez des questions ou besoin d’aide ? <strong>Magali est à votre disposition par téléphone</strong>, prête à vous assister dans votre quête de la ceinture parfaite.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "custom_liquid_MQfRnb",
+        "custom_liquid_nztcw6",
+        "price",
+        "variant_picker",
+        "custom_liquid_faCzKd",
+        "buy_buttons",
+        "custom_liquid_zGBkDq",
+        "collapsible_tab_kRWp8e",
+        "collapsible_tab_XUT6fV",
+        "collapsible_tab_9EM6rE",
+        "collapsible_tab_ByPEA7"
+      ],
+      "custom_css": [
+        ".product-form__submit {margin-bottom: 1rem; font-weight: 700; text-transform: uppercase; font-size: 18px;}",
+        ".accordion__title {font-family: \"Outfit\"; font-size: 20px;}",
+        ".price {font-weight: bold; font-size: 20px;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "columns",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "custom_liquid_Q8gpXV": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"section-template--23000285970760__624b3729-0cae-4467-9c32-faac8f5c819f-padding\">\n    <style>\n  .responsive-img {\n    width: 100%;\n    height: auto;\n  }\n</style>\n<div class=\"page-width\"> \n<img class=\"responsive-img only-desktop\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/offre-privilege-desktop.jpg?v=1739458569\" alt=\"Offre Privilège\">\n<img class=\"responsive-img only-mobile\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/offre-privilege-mobile.jpg?v=1739458438\" alt=\"Offre Privilège\">\n</div>\n  </div>\n\n\n\n<style>\n@media screen and (max-width: 749px) {\n    .only-desktop {\n        display: none !important;\n    }\n}\n\n@media screen and (min-width: 749px) {\n    .only-mobile{\n        display: none !important;\n    }\n}\n</style>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 24
+      }
+    },
+    "product_image_n_with_text_HQ7Xm6": {
+      "type": "product-imageN-with-text",
+      "name": "Image N + texte",
+      "settings": {
+        "image_index": 2,
+        "image_side": "left",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "image_behavior": "none",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "heading": "{{ product.metafields.custom.titre_1.value }}",
+        "heading_size": "h1",
+        "caption": "",
+        "text": "<p>Ajoutez votre texte ici.{{ product.metafields.custom.text_1 | metafield_tag }}</p>",
+        "order_label": "Commander",
+        "redirect_to": "cart",
+        "button_style_secondary": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_image_n_with_text_Vb8QE9": {
+      "type": "product-imageN-with-text",
+      "name": "Image N + texte",
+      "settings": {
+        "image_index": 3,
+        "image_side": "right",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "image_behavior": "none",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "heading": "{{ product.metafields.custom.titre_middle.value }}",
+        "heading_size": "h1",
+        "caption": "",
+        "text": "<p>Ajoutez votre texte ici.{{ product.metafields.custom.text2 | metafield_tag }}</p>",
+        "order_label": "Commander",
+        "redirect_to": "cart",
+        "button_style_secondary": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_image_n_with_text_fF3DEB": {
+      "type": "product-imageN-with-text",
+      "name": "Image N + texte",
+      "settings": {
+        "image_index": 4,
+        "image_side": "left",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "image_behavior": "none",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "heading": "{{ product.metafields.custom.titre_3.value }}",
+        "heading_size": "h1",
+        "caption": "",
+        "text": "{{ product.description }}",
+        "order_label": "Commander",
+        "redirect_to": "cart",
+        "button_style_secondary": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_fLUTgb": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product-grid .card__information .card__heading {display: -webkit-box; max-width: 100%; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1; font-size: 17px; font-family: outfit;}",
+        ".price {font-weight: bold; font-size: 20px;}",
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "on-vous-recommande",
+        "products_to_show": 10,
+        "title": "On vous recommande",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "custom_css": [
+        "h2.related-products__heading.inline-richtext.h2 {margin: 0 0 3rem 0 !important; transform: rotate(-2deg); font-size: 28px !important; border-bottom: 2px SOLID; width: fit-content;}"
+      ],
+      "settings": {
+        "heading": "Complétez votre look",
+        "heading_size": "h2",
+        "products_to_show": 6,
+        "columns_desktop": 5,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_6tw6QK": {
+      "type": "rich-text",
+      "blocks": {
+        "button_bFzD9h": {
+          "type": "button",
+          "settings": {
+            "button_label": "VOIR PLUS DE MODÈLES",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "button_bFzD9h"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_liquid_Q8gpXV",
+    "product_image_n_with_text_HQ7Xm6",
+    "product_image_n_with_text_Vb8QE9",
+    "product_image_n_with_text_fF3DEB",
+    "featured_collection_fLUTgb",
+    "related-products",
+    "rich_text_6tw6QK"
+  ]
+}

@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_iqtNQR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_dkqfNe": {
+          "type": "heading",
+          "settings": {
+            "heading": "La Boutique de la Ceinture",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_dkqfNe"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_DUXJp8": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_Mq887i": {
+          "type": "caption",
+          "settings": {
+            "caption": "LA BOUTIQUE DE LA CEINTURE",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "large"
+          }
+        },
+        "heading_wbgBMj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Qui sommes-nous ?",
+            "heading_size": "h1"
+          }
+        },
+        "text_mRMYhB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Créés à Limoges, en Nouvelle-Aquitaine, nous vous proposons des <a href=\"https://laboutiquedelaceinture.fr/collections/ceintures-femme\" title=\"Ceinture Femme\">ceintures pour femme</a> et des <a href=\"https://laboutiquedelaceinture.fr/collections/ceinture-homme\" title=\"Ceinture Homme\">ceintures pour hommes</a> originales et tendances. Commander chez nous, c'est l'assurance de choisir des ceintures réalisées avec de belles matières et des finitions impeccables. <strong>Laissez-vous séduire et commandez la pièce qui sublimera votre tenue.</strong></p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "caption_Mq887i",
+        "heading_wbgBMj",
+        "text_mRMYhB"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 700px; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 380px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ceinture-couple_1.webp",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_3eFPAy": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_tfjDx6": {
+          "type": "caption",
+          "settings": {
+            "caption": "LA BOUTIQUE DE LA CEINTURE",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "large"
+          }
+        },
+        "heading_pf3jbN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Osez être vous",
+            "heading_size": "h1"
+          }
+        },
+        "text_T6LPn8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Aujourd’hui et plus que jamais, nous sommes à la recherche de qualité dans nos achats et notre façon de vivre. Chacun désire être unique et se démarquer. </p><p>Nous sommes convaincus que la qualité ne devrait pas être réservée à quelques privilégiés.  C’est pourquoi nous vous offrons un accès exclusif à des produits de grande qualité au juste prix.</p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "caption_tfjDx6",
+        "heading_pf3jbN",
+        "text_T6LPn8"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 700px; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 380px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ceinture-femme_d359743d-6bd9-49c1-9bc5-a03add93afc8.webp",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_kPa4Je": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_degQUX": {
+          "type": "caption",
+          "settings": {
+            "caption": "La qualité, c'est l'âme de nos ceintures.",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "large"
+          }
+        },
+        "heading_hWWxCQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "La qualité, c'est l'âme de nos ceintures.",
+            "heading_size": "h1"
+          }
+        },
+        "text_eD7yie": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Nous prenons en considération le moindre détail avec la plus grande attention pour nos <a href=\"https://laboutiquedelaceinture.fr/collections/ceintures-femme\" title=\"Ceintures Femme\">ceintures femme</a> ou nos <a href=\"https://laboutiquedelaceinture.fr/collections/ceinture-homme\" title=\"Ceintures Homme\">ceintures homme</a>. Nous travaillons chaque jour à vous offrir un rapport qualité/prix optimal afin de vous garantir un niveau se satisfaction irréprochable. </p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "caption_degQUX",
+        "heading_hWWxCQ",
+        "text_eD7yie"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 700px; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 380px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ceinture-homme_ad92f48a-9177-4df2-8b6c-b5a08107a923.webp",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_iqtNQR",
+    "image_with_text_DUXJp8",
+    "image_with_text_3eFPAy",
+    "image_with_text_kPa4Je"
+  ]
+}

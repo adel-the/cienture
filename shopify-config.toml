@@ -1,0 +1,3 @@
+[environments.development]
+store = "ceinture-test.myshopify.com"
+theme = "187416019208"

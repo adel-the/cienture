@@ -1,0 +1,48 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "custom_liquid_rFgHGW": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div id=\"shopify-section-adriel-announcement-bar-section\" class=\"shopify-section\"><style>\n  /* ==================== Texte défilant (actuellement commenté) ==================== */\n  .messagedefilant {\n    display: flex;\n    margin: 0;\n    padding: 0;\n    overflow: hidden;\n    position: relative;\n    width: 100%;\n    max-width: 100%;\n    height: 26px;\n    background: rgba(205,226,245,0.5);\n  }\n  .messagedefilant div {\n    position: absolute;\n    min-width: 100%;\n    color: rgb(var(--color-base-text));\n    font-weight: bold;\n  }\n  .messagedefilant div span,\n  .messagedefilant div:after {\n    position: relative;\n    display: inline-block;\n    font-size: 16px;\n    white-space: nowrap;\n    top: 0;\n  }\n  .messagedefilant div span {\n    animation: defilement 10s infinite linear;\n  }\n  .messagedefilant div:after {\n    position: absolute;\n    top: 2px;\n    left: 0;\n    content: attr(data-text);\n    animation: defilement2 10s infinite linear;\n  }\n  @keyframes defilement {\n    0%   { margin-left: 0; }\n    100% { margin-left: -100%; }\n  }\n  @keyframes defilement2 {\n    0%   { margin-left: 100%; }\n    100% { margin-left: 0; }\n  }\n\n  /* ==================== Barre d'annonce ==================== */\n  .as-announcement-bar {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    width: 100%;\n    height: 35px;\n    border-bottom: 1px solid #ebebeb;\n    background: rgb(var(--color-base-text));\n    color: #ebebeb; /* Pour simplifier la gestion des couleurs */\n  }\n\n  .as-announcement-bar .as-wrapper {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    width: 100%;\n  }\n\n  .as-announcement-bar .as-col {\n    display: flex;\n    width: 33%;\n    font-size: 14px;\n    /* Chaque colonne hérite de la couleur du parent,\n       et justifie son contenu spécifiquement en desktop. */\n  }\n  .as-announcement-bar .as-col a {\n    text-decoration: none;\n    color: inherit;\n  }\n  /* Alignement spécifique sur desktop */\n  .as-announcement-bar .as-col:nth-of-type(1) { justify-content: flex-start; }\n  .as-announcement-bar .as-col:nth-of-type(2) { justify-content: center; }\n  .as-announcement-bar .as-col:nth-of-type(3) { justify-content: flex-end; }\n\n  /* ==================== Responsive ==================== */\n  @media screen and (max-width: 860px) {\n    .as-announcement-bar {\n      justify-content: center;\n    }\n    .as-announcement-bar .as-wrapper {\n      justify-content: center;\n    }\n    .as-announcement-bar .as-col {\n      position: absolute;\n      width: 100%;\n      padding: 0 !important;\n      justify-content: center !important;\n      opacity: 0;\n    }\n    .as-announcement-bar .as-col.as-visible {\n      opacity: 1;\n    }\n  }\n</style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', () => {\n    const readingTime = 2000; // 2 secondes\n    const cols = document.querySelectorAll('.as-announcement-bar .as-col');\n    let current = 1;\n\n    setInterval(() => {\n      cols[current - 1].classList.remove('as-visible');\n      if (current === cols.length) current = 0;\n      cols[current].classList.add('as-visible');\n      current++;\n    }, readingTime);\n  });\n</script>\n\n<!-- ==================== Texte défilant (commenté) ==================== -->\n\n\n<!-- ==================== Barre d'annonce ==================== -->\n<div class=\"as-announcement-bar\">\n  <div class=\"as-wrapper page-width\">\n    <!-- Colonne 1 -->\n    <div class=\"as-col\">\n      <a href=\"https://laboutiquedelaceinture.fr/pages/avis-clients\">\n        <img alt=\"Avis clients Trustpilot\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/trustpilot-white.svg?v=1737377269\" style=\"height:17px;width:213px;margin-bottom:-5px;\">\n      </a>\n    </div>\n    <!-- Colonne 2 -->\n    <div class=\"as-col as-visible\" style=\"text-transform:uppercase;\">-50% SUR VOTRE 2ÈME CEINTURE</div>\n    <!-- Colonne 3 -->\n    <div class=\"as-col\">\n      <a href=\"https://laboutiquedelaceinture.fr/pages/livraison-retour\">\n        <img loading=\"lazy\" alt=\"Livraison\" src=\"https://cdn.shopify.com/s/files/1/0564/3544/1700/files/logo-la-poste-v2.svg?v=1668605729\" style=\"height:16px;width:16px;margin-bottom:-4px;\">\n        Livraison &amp; Retours <b>Gratuits</b>\n      </a>\n    </div>\n  </div>\n</div>\n\n\n</div>",
+        "color_scheme": "scheme-5",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_position": "middle-center",
+        "mobile_logo_position": "center",
+        "menu": "main-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "enable_customer_avatar": true,
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_rFgHGW",
+    "header"
+  ]
+}

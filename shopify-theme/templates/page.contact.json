@@ -1,0 +1,179 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_RxF46V": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_HbJ93z": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nous contacter",
+            "heading_size": "h1"
+          }
+        },
+        "text_GwWVxb": {
+          "type": "text",
+          "settings": {
+            "text": "C'est pour un suivi de commande ? Consultez notre page de suivi de commande.",
+            "text_style": "body"
+          }
+        },
+        "buttons_krcRqa": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SUIVI DE COMMANDE",
+            "button_link_1": "/",
+            "button_style_secondary_1": false,
+            "button_label_2": "RETOUR",
+            "button_link_2": "/",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_HbJ93z",
+        "text_GwWVxb",
+        "buttons_krcRqa"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {{display: none; }}",
+        "h2 {font-size: 40px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-desktop-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "image_banner_QDgYKi": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_rgYxdW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nous contacter",
+            "heading_size": "h0"
+          }
+        },
+        "text_Qtc9JR": {
+          "type": "text",
+          "settings": {
+            "text": "C'est pour un suivi de commande ? Consultez notre page de suivi de commande.",
+            "text_style": "body"
+          }
+        },
+        "buttons_w7cUyh": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SUIVI DE COMMANDE",
+            "button_link_1": "/",
+            "button_style_secondary_1": false,
+            "button_label_2": "RETOUR",
+            "button_link_2": "/",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rgYxdW",
+        "text_Qtc9JR",
+        "buttons_w7cUyh"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 768px) {{display: none; }}",
+        "h2 {font-size: 30px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-mobile-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-4",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_Vccb7D": {
+      "type": "rich-text",
+      "blocks": {
+        "text_QULAjj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Avant de nous écrire, consultez notre <strong>Foire Aux Questions</strong> pour voir si votre réponse ne s'y trouve pas déjà. Si vous avez une question sur votre commande, un avis à nous partager, une envie soudaine de nous dire que vous nous aimez, écrivez-nous avec le formulaire ci-dessous. </p>"
+          }
+        },
+        "button_K9X6bY": {
+          "type": "button",
+          "settings": {
+            "button_label": "SUIVI DE COMMANDE",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label_2": "RETOUR",
+            "button_link_2": "#",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_QULAjj",
+        "button_K9X6bY"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 48
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Nous écrire",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_RxF46V",
+    "image_banner_QDgYKi",
+    "rich_text_Vccb7D",
+    "form"
+  ]
+}

@@ -1,0 +1,209 @@
+{{ 'component-image-with-text.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- assign fetch_priority = 'auto' -%}
+{%- if section.index == 1 -%}{% assign fetch_priority = 'high' %}{% endif %}
+
+{%- if section.settings.color_scheme == section.settings.section_color_scheme and section.settings.content_layout == 'no-overlap' -%}
+  {%- assign remove_color_classes = true -%}
+{%- endif -%}
+
+{%- liquid
+  # --- Image choisie par numéro (1-based => 0-based), bornée à la taille du produit ---
+  assign requested = section.settings.image_index | default: 2 | plus: 0
+  if requested < 1
+    assign requested = 1
+  endif
+  assign idx = requested | minus: 1
+
+  assign img_sel = nil
+  if product and product.images and product.images.size > 0
+    assign max_index = product.images.size | minus: 1
+    assign idx = idx | at_most: max_index
+    assign img_sel = product.images[idx]
+  endif
+
+  assign alt_text = product.title
+  if img_sel and img_sel.alt != blank
+    assign alt_text = img_sel.alt
+  endif
+-%}
+
+<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}">
+  <div class="page-width">
+    <div class="image-with-text image-with-text--{{ section.settings.content_layout }} isolate{% if settings.text_boxes_border_thickness > 0 and settings.text_boxes_border_opacity > 0 and settings.media_border_thickness > 0 and settings.media_border_opacity > 0 %} collapse-borders{% endif %}{% unless section.settings.color_scheme == section.settings.section_color_scheme and settings.media_border_thickness > 0 and settings.text_boxes_shadow_opacity == 0 and settings.text_boxes_border_thickness == 0 or settings.text_boxes_border_opacity == 0 %} collapse-corners{% endunless %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      <div class="image-with-text__grid grid grid--gapless grid--1-col grid--{% if section.settings.desktop_image_width == 'medium' %}2-col-tablet{% else %}3-col-tablet{% endif %}{% if section.settings.image_side == 'right' %} image-with-text__grid--reverse{% endif %}">
+
+        <!-- Colonne image -->
+        <div class="image-with-text__media-item image-with-text__media-item--{{ section.settings.desktop_image_width }} image-with-text__media-item--{{ section.settings.desktop_content_position }} grid__item">
+          <div
+            class="image-with-text__media image-with-text__media--{{ section.settings.height }} global-media-settings{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %}{% if img_sel %} media{% else %} image-with-text__media--placeholder placeholder{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}"
+            {% if section.settings.height == 'adapt' and img_sel %}
+              style="padding-bottom: {{ 1 | divided_by: img_sel.aspect_ratio | times: 100 }}%;"
+            {% endif %}
+          >
+            {%- if img_sel -%}
+              {%- if section.settings.image_behavior == 'ambient' or section.settings.image_behavior == 'zoom-in' -%}
+                {%- assign widths = '198, 432, 642, 900, 1284, 1800' -%}
+                {%- capture sizes -%}
+                  (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 1.6667 }}px,
+                  (min-width: 750px) calc((100vw - 130px) / 1.667),
+                  calc((100vw - 50px) / 1.667)
+                {%- endcapture -%}
+              {%- else -%}
+                {%- assign widths = '165, 360, 535, 750, 1070, 1500' -%}
+                {%- capture sizes -%}
+                  (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px,
+                  (min-width: 750px) calc((100vw - 130px) / 2),
+                  calc((100vw - 50px) / 2)
+                {%- endcapture -%}
+              {%- endif -%}
+              {{ img_sel | image_url: width: 1500 | image_tag: sizes: sizes, widths: widths, fetchpriority: fetch_priority, alt: alt_text }}
+            {%- else -%}
+              {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+            {%- endif -%}
+          </div>
+        </div>
+
+        <!-- Colonne texte -->
+        <div class="image-with-text__text-item grid__item">
+          <div
+            id="ImageWithText--{{ section.id }}"
+            class="image-with-text__content image-with-text__content--{{ section.settings.desktop_content_position }} image-with-text__content--desktop-{{ section.settings.desktop_content_alignment }} image-with-text__content--mobile-{{ section.settings.mobile_content_alignment }} image-with-text__content--{{ section.settings.height }} content-container{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %}"
+          >
+            {%- if section.settings.heading != blank -%}
+              <h2 class="image-with-text__heading inline-richtext {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
+            {%- endif -%}
+
+            {%- if section.settings.caption != blank -%}
+              <p class="image-with-text__text image-with-text__text--caption caption-with-letter-spacing">{{ section.settings.caption | escape }}</p>
+            {%- endif -%}
+
+            {%- if section.settings.text != blank -%}
+              <div class="image-with-text__text rte">{{ section.settings.text }}</div>
+            {%- endif -%}
+
+            {%- assign v = product.selected_or_first_available_variant -%}
+            {%- if v and v.available -%}
+              <form method="post" action="/cart/add" class="image-with-text__actions" style="margin-top: 1rem;">
+                <input type="hidden" name="id" value="{{ v.id }}">
+                {%- if section.settings.redirect_to == 'checkout' -%}
+                  <input type="hidden" name="return_to" value="/checkout">
+                {%- endif -%}
+                <button type="submit" class="button{% if section.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}">
+                  {{ section.settings.order_label | default: 'Commander' }}
+                </button>
+              </form>
+            {%- else -%}
+              <button type="button" class="button" disabled style="margin-top: 1rem;">
+                Indisponible
+              </button>
+            {%- endif -%}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Image N + texte",
+  "class": "section",
+  "disabled_on": { "groups": ["header", "footer"] },
+  "settings": [
+    { "type": "range", "id": "image_index", "label": "Numéro d'image (1=1ʳᵉ)", "min": 1, "max": 20, "step": 1, "default": 2 },
+    { "type": "select", "id": "image_side", "label": "Position de l'image", "default": "left",
+      "options": [ { "value": "left", "label": "Gauche" }, { "value": "right", "label": "Droite" } ] },
+
+    { "type": "select", "id": "height", "label": "Hauteur", "default": "adapt",
+      "options": [
+        { "value": "adapt", "label": "Adapter à l’image" },
+        { "value": "small",  "label": "Petite" },
+        { "value": "medium", "label": "Moyenne" },
+        { "value": "large",  "label": "Grande" }
+      ]
+    },
+    { "type": "select", "id": "desktop_image_width", "label": "Largeur image (desktop)", "default": "medium",
+      "options": [
+        { "value": "small",  "label": "Petite" },
+        { "value": "medium", "label": "Moyenne" },
+        { "value": "large",  "label": "Grande" }
+      ]
+    },
+    { "type": "select", "id": "image_behavior", "label": "Animation image", "default": "none",
+      "options": [
+        { "value": "none",    "label": "Aucune" },
+        { "value": "ambient", "label": "Ambiante" },
+        { "value": "zoom-in", "label": "Zoom" }
+      ]
+    },
+
+    { "type": "color_scheme", "id": "section_color_scheme", "label": "Fond de section", "default": "scheme-1" },
+    { "type": "color_scheme", "id": "color_scheme",         "label": "Fond média/texte", "default": "scheme-1" },
+
+    { "type": "select", "id": "content_layout", "label": "Chevauchement contenu", "default": "no-overlap",
+      "options": [
+        { "value": "no-overlap", "label": "Sans chevauchement" },
+        { "value": "overlap",    "label": "Chevauchement" }
+      ]
+    },
+    { "type": "select", "id": "desktop_content_position", "label": "Position (desktop)", "default": "top",
+      "options": [
+        { "value": "top",    "label": "Haut" },
+        { "value": "middle", "label": "Milieu" },
+        { "value": "bottom", "label": "Bas" }
+      ]
+    },
+    { "type": "select", "id": "desktop_content_alignment", "label": "Alignement contenu (desktop)", "default": "left",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ]
+    },
+    { "type": "select", "id": "mobile_content_alignment", "label": "Alignement contenu (mobile)", "default": "left",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ]
+    },
+
+    { "type": "inline_richtext", "id": "heading", "label": "Titre", "default": "Détails du modèle" },
+    { "type": "select", "id": "heading_size", "label": "Taille du titre", "default": "h1",
+      "options": [
+        { "value": "h2", "label": "H2" },
+        { "value": "h1", "label": "H1" },
+        { "value": "h0", "label": "H0" },
+        { "value": "hxl","label": "HXL" },
+        { "value": "hxxl","label": "HXXL" }
+      ]
+    },
+    { "type": "text", "id": "caption", "label": "Légende", "default": "Sous-titre" },
+    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Ajoutez votre texte ici.</p>" },
+
+    { "type": "text", "id": "order_label", "label": "Texte du bouton", "default": "Commander" },
+    { "type": "select", "id": "redirect_to", "label": "Après le clic", "default": "cart",
+      "options": [ { "value": "cart", "label": "Voir le panier" }, { "value": "checkout", "label": "Aller au paiement" } ] },
+    { "type": "checkbox", "id": "button_style_secondary", "label": "Style bouton secondaire", "default": false },
+
+    { "type": "range", "id": "padding_top",    "label": "Marge haut", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 36 },
+    { "type": "range", "id": "padding_bottom", "label": "Marge bas",  "min": 0, "max": 100, "step": 4, "unit": "px", "default": 36 }
+  ],
+  "presets": [ { "name": "Image N + texte" } ]
+}
+{% endschema %}

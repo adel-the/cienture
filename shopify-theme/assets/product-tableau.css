@@ -1,0 +1,28 @@
+.finitions {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin: 20px 0;
+}
+.finitions h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 20px 0 10px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 3px;
+}
+.finitions table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+.finitions td {
+  padding: 6px 8px;
+  vertical-align: top;
+}
+.finitions td:first-child {
+  width: 30%;
+  font-weight: bold;
+  color: #333;
+}
+.finitions td:last-child {
+  color: #555;
+}

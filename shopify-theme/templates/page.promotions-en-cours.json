@@ -1,0 +1,201 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_LNYHeb": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_r7nVgy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Promotions en cours",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_r7nVgy"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {{display: none; }}",
+        "h2 {font-size: 40px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-desktop-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "image_banner_PVxC48": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_6pbX8L": {
+          "type": "heading",
+          "settings": {
+            "heading": "Promotions en cours",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6pbX8L"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 768px) {{display: none; }}",
+        "h2 {font-size: 30px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-mobile-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-4",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_jgdW87": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qyJYfR": {
+          "type": "heading",
+          "settings": {
+            "heading": "-15% avec le code <strong>15POURCENT</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_Rhg7wz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pour en profiter ajouter simplement le code 15POURCENT au paiement de votre commande. <br/><br/>Découvrez vite nos collections :</p>"
+          }
+        },
+        "button_HxxrQN": {
+          "type": "button",
+          "settings": {
+            "button_label": "FEMME",
+            "button_link": "shopify://collections/tendances-femme",
+            "button_style_secondary": false,
+            "button_label_2": "HOMME",
+            "button_link_2": "shopify://collections/meilleures-ventes-homme",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_qyJYfR",
+        "text_Rhg7wz",
+        "button_HxxrQN"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "featured_collection_AbBELe": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product-grid .card__information .card__heading {display: -webkit-box; max-width: 100%; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1; font-size: 17px; font-family: outfit;}",
+        ".price {font-weight: bold; font-size: 20px;}",
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "tendances-femme",
+        "products_to_show": 10,
+        "title": "Meilleures ventes femmes",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 76,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_AJeTUE": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "meilleures-ventes-homme",
+        "products_to_show": 10,
+        "title": "Meilleures ventes hommes",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 80,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_LNYHeb",
+    "image_banner_PVxC48",
+    "rich_text_jgdW87",
+    "featured_collection_AbBELe",
+    "featured_collection_AJeTUE"
+  ]
+}

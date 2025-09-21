@@ -1,0 +1,367 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_LNYHeb": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_r7nVgy": {
+          "type": "heading",
+          "settings": {
+            "heading": "How do I shorten my belt size?",
+            "heading_size": "h1"
+          }
+        },
+        "text_tGkFL8": {
+          "type": "text",
+          "settings": {
+            "text": "Follow our guide and shorten your belt in just a few minutes.",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_r7nVgy",
+        "text_tGkFL8"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {{display: none; }}",
+        "h2 {font-size: 40px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/la-boutique-de-la-ceinture-raccourcir-ceinture.jpg",
+        "image_overlay_opacity": 40,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "image_banner_PVxC48": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_6pbX8L": {
+          "type": "heading",
+          "settings": {
+            "heading": "How do I shorten my belt size?",
+            "heading_size": "h0"
+          }
+        },
+        "text_iKr8rK": {
+          "type": "text",
+          "settings": {
+            "text": "Follow our guide and shorten your belt in just a few minutes.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6pbX8L",
+        "text_iKr8rK"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 768px) {{display: none; }}",
+        "h2 {font-size: 30px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/raccourcir-ceinture-mobile.jpg",
+        "image_overlay_opacity": 40,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-4",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_jgdW87": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qyJYfR": {
+          "type": "heading",
+          "settings": {
+            "heading": "1. Shorten a buckle belt",
+            "heading_size": "h1"
+          }
+        },
+        "text_Rhg7wz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The belt you received may be a little too big, but don't panic, as this will allow you to adjust it perfectly to your size. For belts with buckles, here's how to do it in the video:</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qyJYfR",
+        "text_Rhg7wz"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    },
+    "video_VFimKD": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://youtu.be/DqtiPArg47s",
+        "cover_image": "shopify://shop_images/comment-raccourcir-ma-ceinture.jpg",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_bmcqq6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_EzfpKp": {
+          "type": "heading",
+          "settings": {
+            "heading": "In picture",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_EzfpKp"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_Uh4hGV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_VV9eFf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Comment-ajuster-une-ceinture_3a3e58d0-1dab-474f-a587-99bd2ed498de.webp",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_VV9eFf"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 1,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 16,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_KXfnFE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qCzWc7": {
+          "type": "heading",
+          "settings": {
+            "heading": "Some explanations",
+            "heading_size": "h1"
+          }
+        },
+        "text_e8pUCJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>After taking the desired measurement for your belt, unscrew the buckle screw and remove it. Then cut off the excess piece of leather. A good pair of scissors will suffice, and in any case, if the cut is not perfect, it is not a problem because it will then be covered by the buckle.  </p><p>Use the cut piece as a template to pierce the belt while respecting the distance between the end and the new hole. If you don't have a hole punch, you can use either our hole punch normally included in your package, a knife, or the tip of a chisel. The hole must be large enough for the screw to pass through. Then, simply insert the buckle into the hole you just drilled and tighten the screw securely.</p><p>There you have it, your leather belt is fitted!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qCzWc7",
+        "text_e8pUCJ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "video_czBwX6": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://youtu.be/cOm-FaaHvxY",
+        "cover_image": "shopify://shop_images/raccourcir-ceinture-reversible.jpg",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_zhAWX8": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_A4nqtX": {
+          "type": "heading",
+          "settings": {
+            "heading": "2. Shorten a suit belt",
+            "heading_size": "h1"
+          }
+        },
+        "text_YmRTUW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For suit belts or automatic belts, it's almost the same process as for buckle belts, except that you won't need to drill a new hole.</p><p></p><p>Here's a picture of how to shrink your suit belt or automatic belt.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_A4nqtX",
+        "text_YmRTUW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_pkdkr7": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_FzyzR7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/reduire-taille-ceinture-automatique.webp",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_FzyzR7"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 1,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 16,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_Dt6dJX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_HxNJwC": {
+          "type": "heading",
+          "settings": {
+            "heading": "3. Shorten a reversible belt",
+            "heading_size": "h1"
+          }
+        },
+        "text_EYNPRP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>To shrink a reversible belt you need to pull the buckle, position it perpendicular, open the buckle with a small screwdriver, then cut a little leather as shown in the video below. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HxNJwC",
+        "text_EYNPRP"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_LNYHeb",
+    "image_banner_PVxC48",
+    "rich_text_jgdW87",
+    "video_VFimKD",
+    "rich_text_bmcqq6",
+    "multicolumn_Uh4hGV",
+    "rich_text_KXfnFE",
+    "video_czBwX6",
+    "rich_text_zhAWX8",
+    "multicolumn_pkdkr7",
+    "rich_text_Dt6dJX"
+  ]
+}

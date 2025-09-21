@@ -1,0 +1,230 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_LNYHeb": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_r7nVgy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Plus de 15.000 clients sont ravis de leur ceinture !",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_r7nVgy"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {{display: none; }}",
+        "h2 {font-size: 40px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-desktop-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "image_banner_PVxC48": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_6pbX8L": {
+          "type": "heading",
+          "settings": {
+            "heading": "Plus de 15.000 clients sont ravis de leur ceinture !",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6pbX8L"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 768px) {{display: none; }}",
+        "h2 {font-size: 30px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-mobile-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-4",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_jgdW87": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qyJYfR": {
+          "type": "heading",
+          "settings": {
+            "heading": "Je passe ma commande",
+            "heading_size": "h1"
+          }
+        },
+        "button_HxxrQN": {
+          "type": "button",
+          "settings": {
+            "button_label": "FEMME",
+            "button_link": "shopify://collections/tendances-femme",
+            "button_style_secondary": false,
+            "button_label_2": "HOMME",
+            "button_link_2": "shopify://collections/meilleures-ventes-homme",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_qyJYfR",
+        "button_HxxrQN"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 48
+      }
+    },
+    "featured_collection_AbBELe": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product-grid .card__information .card__heading {display: -webkit-box; max-width: 100%; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1; font-size: 17px; font-family: outfit;}",
+        ".price {font-weight: bold; font-size: 20px;}",
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "tendances-femme",
+        "products_to_show": 10,
+        "title": "Meilleures ventes femmes",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 76,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_AJeTUE": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "meilleures-ventes-homme",
+        "products_to_show": 10,
+        "title": "Meilleures ventes hommes",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 80,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_xhnz6B": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_j7hjTn": {
+          "type": "heading",
+          "settings": {
+            "heading": "+ d'avis clients",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_j7hjTn"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 28
+      }
+    },
+    "custom_liquid_LCpYzL": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<section id=\"shopify-section-template--23000286167368__1657196550036c78a2\" class=\"shopify-section section\"><link href=\"//laboutiquedelaceinture.fr/cdn/shop/t/58/assets/section-multicolumn.css?v=138363567467112740511737197832\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">\n<link rel=\"stylesheet\" href=\"//laboutiquedelaceinture.fr/cdn/shop/t/58/assets/component-slider.css?v=111384418465749404671737197832\" media=\"all\" onload=\"this.media='all'\">\n<noscript><link href=\"//laboutiquedelaceinture.fr/cdn/shop/t/58/assets/component-slider.css?v=111384418465749404671737197832\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" /></noscript><style data-shopify=\"\">.section-template--23000286167368__1657196550036c78a2-padding {\n    padding-top: 27px;\n    padding-bottom: 27px;\n  }\n\n  @media screen and (min-width: 750px) {\n    .section-template--23000286167368__1657196550036c78a2-padding {\n      padding-top: 36px;\n      padding-bottom: 36px;\n    }\n  }</style><div class=\"multicolumn color-background-1 gradient background-primary no-heading\">\n  <div class=\"page-width section-template--23000286167368__1657196550036c78a2-padding isolate\"><slider-component class=\"slider-mobile-gutter\">\n      <ul class=\"multicolumn-list contains-content-container grid grid--2-col-tablet-down grid--3-col-desktop\" id=\"Slider-template--23000286167368__1657196550036c78a2\" role=\"list\"><li id=\"Slide-template--23000286167368__1657196550036c78a2-1\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Super qualité</p><div class=\"rte\"><p>★★★★★</p><p>Super qualité, service client au top</p><p><strong>- Stéphane</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-2\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Ceinture à strass</p><div class=\"rte\"><p>★★★★★</p><p>Magnifique ceinture qui paraît très solide. Service client réactif et sympathique.</p><p><strong>- Guylaine</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-3\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Une équipe au top</p><div class=\"rte\"><p>★★★★★</p><p>Super équipe, très bons produits, très bon service client, excellente expérience. </p><p><strong>- Emmanuuel</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-4\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Nickel</p><div class=\"rte\"><p>★★★★★</p><p>Super expérience. Le choix de ceintures est large et j'ai trouvé mon bonheur en quelques clics. Leur site est très bien fait et j'ai eu Julie sur le chat en ligne pour me conseiller et elle a été au top ! Je reviendrai avec grand plaisir ! Merci pour tout.</p><p><strong>- François</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-5\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">De très beaux produits</p><div class=\"rte\"><p>★★★★★</p><p>De très beaux produits, de qualité. Egalement un vaste choix de ceintures. Site très intéressant.</p><p><strong>- Josiane</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-6\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Très sérieux</p><div class=\"rte\"><p>★★★★★</p><p>Très sérieux. Site et ceintures magnifiques.</p><p><strong>- Georges</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-7\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Parfait</p><div class=\"rte\"><p>★★★★★</p><p>Délai, qualité .</p><p><strong>- Dominique</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-8\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Ravie de mon acaht</p><div class=\"rte\"><p>★★★★★</p><p>Ravie de mon achat d'une ceinture en cuir de qualité+++++</p><p><strong>- Marie-José</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-9\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Super</p><div class=\"rte\"><p>★★★★★</p><p>Très bonne qualité et ceinture emballée avec soin prête à offrir. Cela fait plusieurs fois que je commande et c'est impeccable. Merci. </p><p><strong>- Danielle</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-10\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Parfait</p><div class=\"rte\"><p>★★★★★</p><p>Parfait, article bien reçu, correspond à mes attentes, service très réactif ! Merci beaucoup</p><p><strong>- Estelle</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-11\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Très bonne qualité et jolie couleur !</p><div class=\"rte\"><p>★★★★★</p><p>Très bonne qualité et jolie couleur !<br>Livraison dans les délais annoncés.</p><p><strong>- Audrey</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-12\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Troisième commande</p><div class=\"rte\"><p>★★★★★</p><p>J'en suis à ma 3ème comande de ceinture en cuir en 3 mois. Très satisfaite de cet enseigne.</p><p><strong>- Marc</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-13\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Plusieurs achats</p><div class=\"rte\"><p>★★★★★</p><p>Plusieurs achat sur ce site et rien à dire, livraison  rapide, produit conforme à la description, je recommande à 100 pour 100.</p><p><strong>- Fanck</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-14\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Très bonne expérience</p><div class=\"rte\"><p>★★★★★</p><p>Très bonne expérience, achat facile avec toutes les infos utiles. Réception rapide, envoi soigné.<br>Produit de qualité. Je recommande 👍</p><p><strong>- Marie-Cécile</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-15\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Très bon site</p><div class=\"rte\"><p>★★★★★</p><p>J'ai commandé plein de ceintures dans ce site et niveau livraison  et service client etc au top !</p><p><strong>- Nawel</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-16\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Rien à redire</p><div class=\"rte\"><p>★★★★★</p><p>Achat conforme à mon choix.<br>Reçu sous 10 jours, comme annoncé.</p><p><strong>- Patrice</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-17\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Bonjour</p><div class=\"rte\"><p>★★★★★</p><p>Très bon service!! Rien a signaler.</p><p><strong>- Henri</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-18\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Superbe et robuste</p><div class=\"rte\"><p>★★★★★</p><p>Superbe et robuste ! Je recommande !</p><p><strong>- Madame Blery</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-19\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Heureuse de mon achat</p><div class=\"rte\"><p>★★★★★</p><p>heureuse de mon achat , conforme à mes attentes, j'ai hate de pouvoir le mettre .</p><p><strong>- Pauline</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-20\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Parfait</p><div class=\"rte\"><p>★★★★★</p><p>Parfait , il s’agit de mon deuxième achat, réactivité , qualité , tout est très professionnel .</p><p><strong>- Cliente</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-21\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Professionnel, patient, gentillesse…</p><div class=\"rte\"><p>★★★★★</p><p>Avec une efficacité toute professionnelle et plusieurs échanges, j'ai une très belle ceinture de belle qualité.<br>Une écoute attentive et une gentillesse me feront commander à nouveau sur ce site que je recommande tout particulièrement</p><p><strong>- Linda</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-22\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Parfait</p><div class=\"rte\"><p>★★★★★</p><p>Parfait ! Veste de très belle qualité et livraison très rapide !</p><p><strong>- Luc</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-23\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Merci pour ce très bel achat !!!</p><div class=\"rte\"><p>★★★★★</p><p>Merci pour ce très bel achat !!!<br>Je suis ravie<br>Magnifique,très très confortable.<br>Merci</p><p><strong>- Jacques</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-24\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Très sympathique</p><div class=\"rte\"><p>★★★★★</p><p>A l'écoute très sympathique commande facile</p><p><strong>- Loïc</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-25\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">De la qualité</p><div class=\"rte\"><p>★★★★★</p><p>Site agréable avec de nombreux choix abordable. Facilité de navigation, grande rapidité d'expédition. Plus que surprise en ouvrant le carton ! Très belle ceinture qui taille à merveille, bref ma fille en est ravie ( cadeau de ses 20 ans). Très bon produit et de très bonne qualité. Je recommande et n'hésiterai pas à y retourner.</p><p><strong>- Christophe</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-26\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Exellent</p><div class=\"rte\"><p>★★★★★</p><p>Toujours parfait</p><p><strong>- Jessie</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-27\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Cuirs de haute qualité</p><div class=\"rte\"><p>★★★★★</p><p>Cuirs de haute qualité, excellente tenue dans le temps, cela fait des années que je suis cliente. Merci aussi pour vos bonnes affaires.</p><p><strong>- Loïc</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-28\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Effet de surprise réussi</p><div class=\"rte\"><p>★★★★★</p><p>Mon mari et moi même avions repéré cette ceinture au cours d'une visite sur cette boutique mais nous n'avions pas franchi le pas! J'ai commandé sur le site pour la fête des pères, colis envoyé en toute sécurité, nous sommes très contents de cet achat.</p><p><strong>- Patricia</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-29\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Des articles de hautes qualités</p><div class=\"rte\"><p>★★★★★</p><p>Des articles de hautes qualités, un accueil chaleureux et très pro, pas besoin de taper 1,2,3......pour avoir le service souhaité. Pas de numéro surtaxé. Franchement La boutique de la Ceinture c'est du Sérieux. D'ailleurs je l'ai recommandé à une connaissance</p><p><strong>- Estelle</strong></p></div></div>\n            </div>\n          </li><li id=\"Slide-template--23000286167368__1657196550036c78a2-30\" class=\"multicolumn-list__item grid__item\">\n            <div class=\"multicolumn-card content-container\"><div class=\"multicolumn-card__info\"><p class=\"h3\">Achat pour un cadeau à une amie</p><div class=\"rte\"><p>★★★★★</p><p>Achat pour un cadeau à une amie: expédié très rapidement, à l'adresse que j'ai indiqué. Je recommande vivement le site: en prime, paiement en 4 fois :-)</p><p><strong>- Sabine</strong></p></div></div>\n            </div>\n          </li></ul></slider-component>\n    <div class=\"center\"><a class=\"button button--primary\" href=\"/\">\n          Je commande\n        </a></div>\n  </div>\n</div>\n\n\n</section>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_LNYHeb",
+    "image_banner_PVxC48",
+    "rich_text_jgdW87",
+    "featured_collection_AbBELe",
+    "featured_collection_AJeTUE",
+    "rich_text_xhnz6B",
+    "custom_liquid_LCpYzL"
+  ]
+}

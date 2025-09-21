@@ -1,0 +1,273 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_LNYHeb": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_r7nVgy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Quelle taille choisir ?",
+            "heading_size": "h1"
+          }
+        },
+        "text_tGkFL8": {
+          "type": "text",
+          "settings": {
+            "text": "Trouvez votre taille de ceinture idéale pour femme ou homme.",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_r7nVgy",
+        "text_tGkFL8"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {{display: none; }}",
+        "h2 {font-size: 40px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-desktop-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "image_banner_PVxC48": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_6pbX8L": {
+          "type": "heading",
+          "settings": {
+            "heading": "Quelle taille choisir ?",
+            "heading_size": "h0"
+          }
+        },
+        "text_iKr8rK": {
+          "type": "text",
+          "settings": {
+            "text": "Trouvez votre taille de ceinture idéale pour femme ou homme.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6pbX8L",
+        "text_iKr8rK"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 768px) {{display: none; }}",
+        "h2 {font-size: 30px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/slider-winter-mobile-2.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-4",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_jgdW87": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qyJYfR": {
+          "type": "heading",
+          "settings": {
+            "heading": "Guide des tailles ceinture pour femme & pour homme",
+            "heading_size": "h2"
+          }
+        },
+        "text_Rhg7wz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pour trouver votre <a href=\"https://laboutiquedelaceinture.fr/pages/guide-de-taille-ceinture-femme\"><strong>taille de ceinture pour femme</strong></a> ou votre <a href=\"https://laboutiquedelaceinture.fr/pages/guide-de-taille-ceinture-homme\"><strong>taille de ceinture pour homme</strong></a><strong> </strong>, vous pouvez vous référer à votre taille Française de pantalon, à la taille Américaine de votre pantalon ou à votre tour de taille puis suivre notre guide des tailles ci-dessous.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qyJYfR",
+        "text_Rhg7wz"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_Uh4hGV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_VV9eFf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/guide-taille-ceinture-2-wo.webp",
+            "title": "",
+            "text": "<p>Si vous hésitez sur la taille de votre ceinture, nous vous conseillons de choisir une taille un peu plus grande car il sera plus facile de raccourcir la ceinture que de l'agrandir. Pour raccourcir votre ceinture, vous pouvez soit rendre visite à votre cordonnier qui pourra ajuster pour vous la taille de la ceinture (<strong>cette opération est en général proposée gratuitement) </strong>soit le faire par vous même en quelques étapes très simple. </p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_VV9eFf"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 1,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_KXfnFE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qCzWc7": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tant que vous êtes là !",
+            "heading_size": "h1"
+          }
+        },
+        "text_e8pUCJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Découvrez nos meilleures ventes de ceintures pour femmes et pour hommes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qCzWc7",
+        "text_e8pUCJ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "featured_collection_AbBELe": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product-grid .card__information .card__heading {display: -webkit-box; max-width: 100%; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1; font-size: 17px; font-family: outfit;}",
+        ".price {font-weight: bold; font-size: 20px;}",
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "tendances-femme",
+        "products_to_show": 10,
+        "title": "Meilleures ventes femmes",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_AJeTUE": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "meilleures-ventes-homme",
+        "products_to_show": 10,
+        "title": "Meilleures ventes hommes",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_LNYHeb",
+    "image_banner_PVxC48",
+    "rich_text_jgdW87",
+    "multicolumn_Uh4hGV",
+    "rich_text_KXfnFE",
+    "featured_collection_AbBELe",
+    "featured_collection_AJeTUE"
+  ]
+}

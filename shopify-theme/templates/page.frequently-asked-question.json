@@ -1,0 +1,257 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "collapsible_content_6hcX6J": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_bWikAQ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment profiter de la 3ème ceinture offerte ?",
+            "icon": "none",
+            "row_content": "<p>Pour profiter de la 3ème ceinture offerte, ajoutez simplement 3 ceintures à votre panier et la ceinture la moins cher vous sera offerte. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_QHzkYU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quelle taille de ceinture choisir ?",
+            "icon": "none",
+            "row_content": "",
+            "page": "quelle-taille-choisir"
+          }
+        },
+        "collapsible_row_yzApYt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Proposez-vous d'autres tailles que celles affichées ?",
+            "icon": "none",
+            "row_content": "<p>Malheureusement non, toutes les tailles que nous proposons sont affichées en ligne. Nous ne pouvons pas faire des tailles plus grandes ou plus petites que celles affichées sur notre site. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_tHYdDf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Je recherche un type de ceinture précis, pouvez-vous me le réaliser ?",
+            "icon": "none",
+            "row_content": "<p>Oui, nous sommes en mesure de vous porposer des ceintures \"sur-mesure\". Pour cela, envoyez-nous votre demande à l'adresse hello@laboutiquedelaceinture.fr et nous vous répondrons dans les meilleurs délais.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9ftfC8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Dois-je créer un compte pour passer commande ?",
+            "icon": "none",
+            "row_content": "<p>Non, la création de compte n'est pas obligatoire, vous pouvez commander en tant qu'invité. Vous pouvez égaelment faire le choix de créer un compte pour passer votre commande. Cela vous permettra de gagner du temps lors de votre prochaine commande mais aussi de ne rentrer qu’une seule fois vos adresses de facturation et de livraison, de vous connecter à votre compte pour suivre ou annuler une commande.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_G4C4yT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Avez-vous des avis clients vérifiés ?",
+            "icon": "none",
+            "row_content": "<p>Oui, nous utilisons Trustpilot pour nos avis clients. Vous pouvez consulter nos avis directement sur Truspilot ici : <a href=\"https://fr.trustpilot.com/review/laboutiquedelaceinture.fr?stars=5\" target=\"_blank\">https://fr.trustpilot.com/review/laboutiquedelaceinture.fr </a> </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GCFQVx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Où sont fabriqués vos produits ?",
+            "icon": "none",
+            "row_content": "<p>Chez La Boutique de la Ceinture, nous  proposons des produits fabriqués en France ou en Asie, alliant le savoir-faire local et international. Une partie de notre collection est réalisée dans notre atelier en France, où des artisans expérimentés travaillent avec passion pour créer des ceintures uniques, synonymes de qualité et d'élégance. Nous vous invitons à découvrir cette expertise française en visitant notre page dédiée : <a href=\"https://laboutiquedelaceinture.fr/pages/atelier-ceinture-france\">notre atelier en France</a>, où une vidéo vous plongera dans les coulisses de notre production. Parallèlement, nos produits fabriqués en Asie reflètent l'excellence reconnue de ces régions dans le travail du cuir. La Chine Continentale, en particulier, est réputée depuis des générations pour son savoir-faire exceptionnel, nous permettant de garantir des finitions exemplaires. Cette double approche, combinant les talents d'artisans français et asiatiques, nous permet d'offrir une gamme variée qui respecte nos standards de qualité, de durabilité et d'éthique. Nous collaborons étroitement avec nos partenaires pour que chaque pièce réponde à notre engagement envers l'excellence, tout en maintenant des prix compétitifs. Découvrez la richesse de notre univers, où tradition et innovation s'entrelacent pour offrir des produits d'exception.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zbHzHp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Livrez-vous dans d'autres pays que la France ?",
+            "icon": "none",
+            "row_content": "<p>Oui, nous livrons également en Belgique et en Suisse.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_rLiqMb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "La livraison est-elle gratuite ?",
+            "icon": "none",
+            "row_content": "<p>Oui, la livraison est gratuite sans minimum d'achat. Nous livrons à domicile en France, en Belgique et en Suisse. La livraison \"No Stress\" est incluse : livraison directement en boite aux lettres si vous n'êtes pas chez vous au moment de la livraison.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_qF8Mgw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Et si je ne suis pas chez moi au moment de livraison ?",
+            "icon": "none",
+            "row_content": "<p>La dimension de nos colis est conçue pour tenir en boite aux lettres ce qui veut dire que si vous n'êtes pas là au moment de la livraison, le livreur a pour instruction de laisser votre colis en boite aux lettres. Si jamais votre boite aux lettres ne peut pas accueillir de colis, votre commande sera déposée au point relais le plus proche. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_fpDCmk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quel est le délai de livraison ?",
+            "icon": "none",
+            "row_content": "<p>La livraison est gratuite sans minimum d'achat. Nous livrons à domicile sous 8 à 12 jours, en France, en Belgique et en Suisse par Colissimo ou Colis Privé. La livraison \"No Stress\" est incluse : livraison directement en boite aux lettres ou en Point Relais si vous n'êtes pas chez vous au moment de la livraison. Notez que notre délai de livraison peut être rallongé en période de forte activité et de soldes.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_6n3T9y": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment suivre ma commande ?",
+            "icon": "none",
+            "row_content": "<p>Pour suivre l'état d'avancement de votre commande, merci de consulter notre page : <a href=\"https://laboutiquedelaceinture.fr/apps/suivi\" target=\"_self\">Suivi de commande</a> </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_43XjK4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Je n'ai pas encore reçu mon colis, que faire ?",
+            "icon": "none",
+            "row_content": "<p>Dans un premier temps, nous vous encourageons à consulter notre page de suivi de commande ici : <a href=\"https://laboutiquedelaceinture.fr/pages/suivi-colis\" target=\"_self\">https://laboutiquedelaceinture.fr/pages/suivi-colis</a>, puis si votre colis est indiqué comme livré et que vous ne l'avez pas reçu, merci de nous écrire à l'adresse hello@laboutiquedelaceinture.fr afin d'ouvrir une réclamation avec le transporteur. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_NynaY4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment effectuer un retour ?",
+            "icon": "none",
+            "row_content": "<p>Dans le cas où le produit ne vous conviendrait pas et que vous souhaitez exercer votre droit de rétractation, vous disposez de 30 jours à partir de la réception du colis pour contacter notre service client par e-mail à l’adresse suivante : hello@laboutiquedelaceinture.fr. Veuillez indiquer dans votre e-mail votre numéro de commande et indiquer quel produit vous souhaitez retourner. Les retours sont gratuits pour toute demande d'échange ou demande de bon d'achat. En cas de demande de remboursement, des frais de retour de 6,90 € seront déduits du montant remboursé. Nous effectuons les remboursements dans un délai maximum de 10 jours après réception de votre retour, directement sur le moyen de paiement utilisé lors de la commande. <strong>ATTENTION</strong> : Dans le cadre de notre offre \"2x Ceintures Achetées = La 3ème Offerte\", la ceinture offerte vous sera facturée en cas de retour de l'une ou des deux ceintures payées si vous décidez de la conserver. Dans le cadre de notre offre \"-50% sur votre 2ème ceinture\" et si vous retournez la ceinture commandée au prix classique, nous vous rembourserons la valeur de cette ceinture moins les 50% du montant total du 2ème modèle reçu.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cwaCCg": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "La ceinture que j'ai commandé est trop grande, puis-je la raccourcir ?",
+            "icon": "none",
+            "row_content": "<p>Oui, la plupart de nos centures peuvent être parfaitement adaptées à votre taille en suivant ces quelques étapes : <a href=\"https://laboutiquedelaceinture.fr/pages/raccourcir-ma-ceinture\" target=\"_self\">Comment raccourcir ma ceinture </a> </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_QAPcCR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pendant combien de temps puis-je faire un retour ?",
+            "icon": "none",
+            "row_content": "<p>Vous pouvez nous faire un retour pendant 30 jours après la date de réception de votre commande. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_kyBgVg": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Les retours sont-ils gratuits ?",
+            "icon": "none",
+            "row_content": "<p>Les retours sont gratuits pour toute demande d'échange ou demande de bon d'achat. En cas de demande de remboursement, des frais de retour de 6,90 € seront déduits du montant remboursé. Nous effectuons les remboursements dans un délai maximum de 10 jours après réception de votre retour, directement sur le moyen de paiement utilisé lors de la commande</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_UVFNAN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment se passe le remboursement en cas de retour ?",
+            "icon": "none",
+            "row_content": "<p>Une fois votre colis retour réceptionné, nous procédons immédiatement au remboursement de votre commande sur le compte bancaire utilisé lors de votre paiement.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_FGB8Mn": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quels sont les moyens de paiement acceptés ?",
+            "icon": "none",
+            "row_content": "<p>Nous acceptons les paiements par CB, Visa, MasterCard, American Express, Paypal, Apple Pay, Google Pay (via le paiement en 1-CLIC).</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_YJWz3A": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Les paiements sont-ils sécurisés ?",
+            "icon": "none",
+            "row_content": "<p>Bien sûr, votre paiement en ligne est entièrement sécurisé. Tous les paiements en ligne par carte bancaire ou de crédit sont réalisés via le protocole de sécurité SSL/TLS qui permet le cryptage de vos coordonnées bancaires lors de leur transmission aux serveurs bancaires sécurisés. Ceci implique qu’aucune information bancaire vous concernant ne transite par notre site. Nous utilisons de plus le protocole « 3D secure » qui permet de sécuriser les paiements que vous effectuez par carte bancaire, et en évite une utilisation frauduleuse.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_tiDNgP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Je n'aime pas payer par CB en ligne, puis-je vous faire un virement ?",
+            "icon": "none",
+            "row_content": "<p>Malheureusement non, nous n'acceptons pas à ce jour les virements bancaires. </p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_bWikAQ",
+        "collapsible_row_QHzkYU",
+        "collapsible_row_yzApYt",
+        "collapsible_row_tHYdDf",
+        "collapsible_row_9ftfC8",
+        "collapsible_row_G4C4yT",
+        "collapsible_row_GCFQVx",
+        "collapsible_row_zbHzHp",
+        "collapsible_row_rLiqMb",
+        "collapsible_row_qF8Mgw",
+        "collapsible_row_fpDCmk",
+        "collapsible_row_6n3T9y",
+        "collapsible_row_43XjK4",
+        "collapsible_row_NynaY4",
+        "collapsible_row_cwaCCg",
+        "collapsible_row_QAPcCR",
+        "collapsible_row_kyBgVg",
+        "collapsible_row_UVFNAN",
+        "collapsible_row_FGB8Mn",
+        "collapsible_row_YJWz3A",
+        "collapsible_row_tiDNgP"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_6hcX6J"
+  ]
+}

@@ -1,0 +1,274 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_iqtNQR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_dkqfNe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Livraison & Retours",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_dkqfNe"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_DUXJp8": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_Mq887i": {
+          "type": "caption",
+          "settings": {
+            "caption": "LA BOUTIQUE DE LA CEINTURE",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "large"
+          }
+        },
+        "heading_wbgBMj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Qui sommes-nous ?",
+            "heading_size": "h1"
+          }
+        },
+        "text_mRMYhB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>La <strong>livraison est gratuite</strong> sans minimum d'achat. Nous livrons <strong>à domicile sous 8 à 12 jours</strong>, en France, en Belgique et en Suisse par <strong>Colissimo</strong>. La livraison \"No Stress\" est incluse : livraison directement en boite aux lettres ou en Point Relais si vous n'êtes pas chez vous au moment de la livraison. Notez que notre délai de livraison peut être rallongé de quelques jours en période de forte activité.</p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "caption_Mq887i",
+        "heading_wbgBMj",
+        "text_mRMYhB"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 43.5rem; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 250px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/livraison_72d592a3-4a3a-40f8-863d-1b92eca35085.webp",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_y7iJVK": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_erxDGg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Emballée avec soin",
+            "heading_size": "h1"
+          }
+        },
+        "text_ndeW6c": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chaque commande est soigneusement emballée dans un petit sac en toile de jute. Le jute est une <strong>matière naturelle végétale, biodégradable et recyclable</strong>. Cette fibre végétale est issue d’une plante dont la tige, grêle et droite, peut atteindre jusqu’à 4m de hauteur et dont la<strong> </strong>culture ne nécessite pas d’engrais et de pesticides. </p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_erxDGg",
+        "text_ndeW6c"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 43.5rem; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 250px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/emballage.avif",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_gXCpTE": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_EmVqVx": {
+          "type": "caption",
+          "settings": {
+            "caption": "LA BOUTIQUE DE LA CEINTURE",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "large"
+          }
+        },
+        "heading_Y3a6AD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Suivi Colis en ligne",
+            "heading_size": "h1"
+          }
+        },
+        "text_FGVLQU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>La Boutique de la Ceinture vous communique le numéro de tracking dès la confirmation d'expédition de votre colis. Vous pouvez alors vous rendre directement sur notre site pour suivre l'avancement de votre livraison en suivant <a href=\"https://laboutiquedelaceinture.fr/apps/suivi\" title=\"https://laboutiquedelaceinture.fr/apps/suivi\">ce lien</a>. Si vous rencontrez un souci, n’hésitez pas à nous contacter par email à l'adresse hello@laboutiquedelaceinture.fr. </p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_V3fkTq": {
+          "type": "button",
+          "settings": {
+            "button_label": "SUIVRE MA COMMANDE",
+            "button_link": "/",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption_EmVqVx",
+        "heading_Y3a6AD",
+        "text_FGVLQU",
+        "button_V3fkTq"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 43.5rem; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 250px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Top-10-des-applications-suivi-de-colis-pour-Android-et-iOS.jpg",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_LachGb": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_33gqNQ": {
+          "type": "caption",
+          "settings": {
+            "caption": "LA BOUTIQUE DE LA CEI",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "large"
+          }
+        },
+        "heading_KAF8xe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Retours Gratuits 30 Jours",
+            "heading_size": "h1"
+          }
+        },
+        "text_hmNyQQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dans le cas où le produit ne vous conviendrait pas, vous <strong>disposez de 30 jours</strong> à partir de la réception du colis pour nous retourner votre commande.</p><p><strong>Les retours sont gratuits pour toute demande d'échange ou demande de bon d'achat.</strong> En cas de demande de remboursement, des frais de retour de 6,90 € seront déduits du montant remboursé. Nous effectuons les remboursements dans un délai maximum de 10 jours après réception de votre retour, directement sur le moyen de paiement utilisé lors de la commande.</p><p>*Voir conditions </p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_eJhBnF": {
+          "type": "button",
+          "settings": {
+            "button_label": "DEMANDE DE RETOUR",
+            "button_link": "/",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption_33gqNQ",
+        "heading_KAF8xe",
+        "text_hmNyQQ",
+        "button_eJhBnF"
+      ],
+      "custom_css": [
+        "a.button {font-size: 18px !important; padding: 0 3rem !important;}",
+        "@media only screen and (min-width: 768px) {.image-with-text__media--large {height: 43.5rem; }}",
+        "@media only screen and (max-width: 768px) {.image-with-text__media--large {height: 250px; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/2020_Cover_RetourBALb.webp",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_iqtNQR",
+    "image_with_text_DUXJp8",
+    "image_with_text_y7iJVK",
+    "image_with_text_gXCpTE",
+    "image_with_text_LachGb"
+  ]
+}

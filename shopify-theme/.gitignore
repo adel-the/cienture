@@ -1,0 +1,94 @@
+# Shopify Theme Development .gitignore
+
+# Shopify CLI generated files
+.shopifyignore
+
+# Theme settings and data (contains sensitive store data)
+config/settings_data.json
+
+# Local development files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node.js dependencies (if using build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build output directories
+dist/
+build/
+.cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.sass-cache/
+
+# Source map files (if not needed in production)
+*.css.map
+*.js.map
+
+# Backup files
+*.bak
+*.backup
+
+# Log files
+*.log
+logs/
+
+# Theme development tools
+.themekit
+config.yml
+
+# Shopify development files
+.shopify/
+
+# Compiled assets (if using a build process)
+assets/compiled/
+assets/minified/
+
+# Local theme backup files
+*.zip
+
+# Testing files
+coverage/
+.nyc_output/
+
+# Documentation build files
+docs/_build/
+
+# MacOS specific
+.AppleDouble
+.LSOverride
+
+# Windows specific
+desktop.ini
+
+# Linux specific
+*~
+
+# Shopify Partner specific
+.partner/
