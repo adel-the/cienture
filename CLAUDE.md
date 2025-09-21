@@ -103,3 +103,23 @@ Cette règle est OBLIGATOIRE et ne doit jamais être ignorée pour garantir la q
    - Anticiper les effets de bord
 
 Ces règles sont OBLIGATOIRES et garantissent un code de qualité, maintenable et sans bugs cachés.
+
+## Git & GitHub Rules
+
+### Authentication automatique
+
+10. **Ne jamais demander d'authentification GitHub**
+    - Le repository est déjà configuré: https://github.com/adel-the/cienture
+    - Utiliser directement `git push` sans demander de confirmation
+    - Assumer que l'authentification est déjà en place
+    - Si une erreur d'authentification survient, essayer de la résoudre automatiquement
+
+### Git workflow automatique
+
+11. **Commits et push automatiques**
+    - Faire des commits réguliers sans demander
+    - Push automatiquement après chaque série de modifications importantes
+    - Utiliser des messages de commit descriptifs
+    - Ne pas attendre d'instruction pour synchroniser avec GitHub
+
+Ces règles garantissent un workflow fluide sans interruptions inutiles.
