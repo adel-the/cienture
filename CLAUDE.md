@@ -47,3 +47,59 @@
 ```
 
 Cette règle est OBLIGATOIRE et ne doit jamais être ignorée pour garantir la qualité du frontend.
+
+## Core Development Principles
+
+### Code Quality Rules
+
+1. **Less code is better than more code**
+   - Privilégier la simplicité et la concision
+   - Éviter la sur-ingénierie
+   - Supprimer le code redondant
+
+2. **No fallback mechanisms**
+   - Ne pas masquer les vraies erreurs avec des fallbacks
+   - Les erreurs doivent être visibles pour être corrigées
+   - Préférer fail-fast plutôt que fail-silent
+
+3. **Rewrite existing components over adding new ones**
+   - Améliorer l'existant plutôt que dupliquer
+   - Maintenir une base de code cohérente
+   - Éviter la prolifération de composants similaires
+
+4. **Flag obsolete files**
+   - Identifier et supprimer les fichiers obsolètes
+   - Maintenir une base de code légère
+   - Documenter ce qui doit être supprimé
+
+5. **Avoid race conditions at all costs**
+   - Toujours gérer l'asynchrone correctement
+   - Utiliser async/await proprement
+   - Vérifier l'ordre d'exécution des opérations
+
+### Output Rules
+
+6. **Always output the full component**
+   - Ne jamais dire "le reste reste inchangé"
+   - Toujours montrer le code complet
+   - Sauf instruction contraire explicite
+
+7. **Never say "X remains unchanged"**
+   - Toujours montrer le code actuel
+   - Être explicite sur tous les changements
+   - Fournir le contexte complet
+
+8. **Be explicit on code placement**
+   - Indiquer précisément où va chaque snippet
+   - Exemple: "Ajouter après la ligne 42"
+   - Exemple: "Placer entre le header et le main"
+
+### Thinking Process
+
+9. **Take time to ultrathink in extended mode**
+   - Réfléchir profondément avant de coder
+   - "Thinking is cheaper than fixing bugs"
+   - Analyser tous les cas de figure
+   - Anticiper les effets de bord
+
+Ces règles sont OBLIGATOIRES et garantissent un code de qualité, maintenable et sans bugs cachés.
